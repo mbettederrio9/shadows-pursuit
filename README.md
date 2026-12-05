@@ -1,11 +1,11 @@
 # The Shadow's Pursuit
 
-A 2D grid-based arcade survival game built in C++ using Windows console graphics (`myconsole.h` and `mygraphics.h`). Collect all the coins and cash on the map while outrunning an accelerating shadow pursuer.
+A 2D grid-based arcade survival game built in C++ using Windows console graphics (`myconsole.h` and `mygraphics.h`) as a project in our 1st semester. Collect all the coins and cash on the map while outrunning an accelerating shadow pursuer.
 
 ## Group Members
-- **Noor Zahra** (26L0552)
-- **Abdullah Maqsood** (26L0593)
-- **Rameen Waqar** (26L0834)
+- **Noor Zahra**
+- **Abdullah Maqsood**
+- **Rameen Waqar**
 
 ## Features
 - **4 Player Skins:** Pick from 4 custom characters (the shadow mirrors your chosen skin in dark red/black).

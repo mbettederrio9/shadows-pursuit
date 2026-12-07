@@ -32,7 +32,7 @@ A 2D grid-based arcade survival game built in C++ using Windows console graphics
 <img width="3840" height="2040" alt="Choose Map" src="https://github.com/user-attachments/assets/02b83a7d-0e98-4391-809e-b5487385d9c7" />
 <img width="3840" height="2040" alt="Game Interface" src="https://github.com/user-attachments/assets/43a13608-063e-4fa7-afd0-59f4f83e3163" />
 
-## How to Run (Windows)
+## How to Run(Windows)
 Make sure `myconsole.h`, `myconsole.cpp`, `mygraphics.h`, and `mygraphics.cpp` are in the same folder, then compile and run:
 
 ```bash
